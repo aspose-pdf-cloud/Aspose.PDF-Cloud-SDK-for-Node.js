@@ -93,6 +93,10 @@ export class Cell {
     */
     'htmlFragment': string;
     /**
+    * Gets or sets MD format fragment.
+    */
+    'mDFragment': string;
+    /**
     * Gets or sets ImageFragment list.
     */
     'images': Array<ImageFragment>;
@@ -173,6 +177,11 @@ export class Cell {
         {
             "name": "htmlFragment",
             "baseName": "HtmlFragment",
+            "type": "string"
+        },
+        {
+            "name": "mDFragment",
+            "baseName": "MDFragment",
             "type": "string"
         },
         {
